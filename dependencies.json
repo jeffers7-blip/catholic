@@ -1,0 +1,7 @@
+{
+  "core": "2.4.19",
+  "plugins": {
+    "SocialLoginPlugin": "1.4.0"
+  },
+  "engineVersion": "1.0.82"
+}

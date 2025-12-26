@@ -1,0 +1,73 @@
+PODS:
+  - AppAuth (1.7.6):
+    - AppAuth/Core (= 1.7.6)
+    - AppAuth/ExternalUserAgent (= 1.7.6)
+  - AppAuth/Core (1.7.6)
+  - AppAuth/ExternalUserAgent (1.7.6):
+    - AppAuth/Core
+  - FBAEMKit (17.3.0):
+    - FBSDKCoreKit_Basics (= 17.3.0)
+  - FBSDKCoreKit (17.3.0):
+    - FBAEMKit (= 17.3.0)
+    - FBSDKCoreKit_Basics (= 17.3.0)
+  - FBSDKCoreKit_Basics (17.3.0)
+  - FBSDKLoginKit (17.3.0):
+    - FBSDKCoreKit (= 17.3.0)
+  - GoNativeCore (2.4.18):
+    - GoNativeCore/Binary (= 2.4.18)
+  - GoNativeCore/Binary (2.4.18)
+  - GoogleSignIn (6.2.4):
+    - AppAuth (~> 1.5)
+    - GTMAppAuth (~> 1.3)
+    - GTMSessionFetcher/Core (< 3.0, >= 1.1)
+  - GTMAppAuth (1.3.1):
+    - AppAuth/Core (~> 1.6)
+    - GTMSessionFetcher/Core (< 3.0, >= 1.5)
+  - GTMSessionFetcher/Core (2.3.0)
+  - MedianIcons (1.0.8)
+  - SocialLoginPlugin/Binary (1.4.0):
+    - FBSDKCoreKit (~> 17.3.0)
+    - FBSDKLoginKit (~> 17.3.0)
+    - GoNativeCore
+    - GoogleSignIn (~> 6.2.4)
+  - SSZipArchive (2.6.0)
+
+DEPENDENCIES:
+  - GoNativeCore
+  - MedianIcons
+  - SocialLoginPlugin/Binary
+  - SSZipArchive (~> 2.6.0)
+
+SPEC REPOS:
+  "git@github.com:gonativeio/gonative-specs.git":
+    - GoNativeCore
+    - MedianIcons
+    - SocialLoginPlugin
+  trunk:
+    - AppAuth
+    - FBAEMKit
+    - FBSDKCoreKit
+    - FBSDKCoreKit_Basics
+    - FBSDKLoginKit
+    - GoogleSignIn
+    - GTMAppAuth
+    - GTMSessionFetcher
+    - SSZipArchive
+
+SPEC CHECKSUMS:
+  AppAuth: d4f13a8fe0baf391b2108511793e4b479691fb73
+  FBAEMKit: 92f488a9c97208e2f6f01655750944d213fbc0b0
+  FBSDKCoreKit: 1be47a742ccdddf8dd85272c3953534214dc0f30
+  FBSDKCoreKit_Basics: fcafe75f7deeed1146d04ea51b45a69731e63c16
+  FBSDKLoginKit: ad0d6485feace32d65f407f6a288c4dfa8ec559c
+  GoNativeCore: 532caa3fd65f25cbb6166c06d2a0d0fb247afaee
+  GoogleSignIn: 5651ce3a61e56ca864160e79b484cd9ed3f49b7a
+  GTMAppAuth: 0ff230db599948a9ad7470ca667337803b3fc4dd
+  GTMSessionFetcher: 3a63d75eecd6aa32c2fc79f578064e1214dfdec2
+  MedianIcons: 3c9cd1c257123922fbb67997d33499ec68e08123
+  SocialLoginPlugin: 1c212cd094b58ae2c948fd24c446d2b3ee8d3090
+  SSZipArchive: 8a6ee5677c8e304bebc109e39cf0da91ccef22ea
+
+PODFILE CHECKSUM: 0bf93c18b7b2cb72007cf1916d90bf640e6fad6f
+
+COCOAPODS: 1.16.2
